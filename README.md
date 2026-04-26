@@ -1,0 +1,2 @@
+# Speakhire Hub Attendance Gating
+
